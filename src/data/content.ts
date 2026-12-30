@@ -1,5 +1,5 @@
 // Edit personal details here. Empty links show as "to be added".
-export const links={github:'https://github.com/xalfkhlil-eng',linkedin:'',email:''}
+export const links={github:'https://github.com/xalfkhlil-eng',linkedin:'',email:'xalfkhlil@gmail.com'}
 export const stayfinder='https://github.com/xalfkhlil-eng/StayFinder'
 export const nav=['home','about','skills','projects','experience','contact'] as const
 export const layers=[['ui','React, TypeScript'],['api','Node.js, Express'],['data','PostgreSQL']]

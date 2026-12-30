@@ -1,7 +1,7 @@
 import {useTranslation} from 'react-i18next'
 import {ExternalLink} from 'lucide-react'
 import Section from '../components/Section'
-import ContactLinks from '../components/ContactLinks'
+import Contact from './Contact'
 import {stayfinder} from '../data/content'
 export default function Work(){
  const {t}=useTranslation()
@@ -26,6 +26,6 @@ export default function Work(){
    </article>
   </Section>
   <Section id="experience" title={t('expTitle')}>{['uni','work'].map(k=><div className="card" key={k}><h3 className="text-xl">{t(k)}</h3><p>{t(k+'Text')}</p></div>)}</Section>
-  <Section id="contact" title={t('contact')}><ContactLinks/></Section>
+  <Contact/>
  </>
 }

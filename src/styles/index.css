@@ -81,6 +81,22 @@ html[dir=rtl] .hero-title{letter-spacing:normal;animation-name:hero-reveal-rtl}
 .project-tech-badge{border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--ink);background:color-mix(in srgb,var(--acc) 5%,var(--card));font-size:.84rem;font-weight:600}
 .project-github-link{display:inline-flex;flex:none;align-items:center;justify-content:center;gap:9px;white-space:nowrap;transition:transform .2s ease,box-shadow .2s ease}
 .project-github-link:hover{transform:translateY(-2px);box-shadow:0 8px 20px color-mix(in srgb,var(--acc) 24%,transparent)}
+.contact-panel{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);align-items:center;gap:clamp(28px,6vw,76px);padding:clamp(24px,5vw,52px);border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 7%,var(--card)),var(--card) 58%);box-shadow:0 18px 48px color-mix(in srgb,var(--ink) 7%,transparent)}
+.contact-description{max-width:38ch;margin:0;color:var(--mute);font-size:clamp(1.05rem,1.8vw,1.2rem);line-height:1.8}
+.contact-options{display:grid;gap:12px}
+.contact-email,.contact-social{display:flex;align-items:center;gap:15px;min-width:0;border:1px solid var(--line);border-radius:14px;color:var(--ink);background:var(--card);text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.contact-email{padding:18px}
+.contact-email:hover,.contact-social:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--acc) 65%,var(--line));box-shadow:0 10px 24px color-mix(in srgb,var(--acc) 12%,transparent)}
+.contact-icon{display:grid;flex:none;width:46px;height:46px;place-items:center;border-radius:12px;color:var(--acc);background:color-mix(in srgb,var(--acc) 11%,var(--card))}
+.contact-email-copy{display:grid;min-width:0;gap:4px}
+.contact-label{color:var(--mute);font-size:.84rem;font-weight:600}
+.contact-address{overflow-wrap:anywhere;font-weight:700}
+.contact-action{display:inline-flex;flex:none;align-items:center;gap:5px;margin-inline-start:auto;color:var(--acc);font-size:.85rem;font-weight:700}
+.contact-social{min-height:56px;padding:14px 18px;color:var(--mute)}
+.contact-social>svg:first-child{color:var(--acc)}
+.contact-social-arrow{margin-inline-start:auto}
+@media(max-width:767px){.contact-panel{grid-template-columns:minmax(0,1fr);gap:24px}.contact-email{flex-wrap:wrap}.contact-action{margin-inline-start:auto}}
+@media(max-width:420px){.contact-email{gap:12px}.contact-action{width:100%;margin-inline-start:58px}}
 .interaction-ripple-layer{position:fixed;z-index:50;inset:0;overflow:hidden;pointer-events:none}
 .interaction-ripple{position:absolute;width:1px;height:1px;animation:interaction-ripple-fade .62s ease-out forwards}
 .interaction-ripple__wave,.interaction-ripple__ring,.interaction-ripple__particle{position:absolute;top:0;left:0;display:block;transform:translate(-50%,-50%)}
@@ -97,6 +113,8 @@ html[dir=rtl] .hero-title{letter-spacing:normal;animation-name:hero-reveal-rtl}
 @media(prefers-reduced-motion:reduce){
  .featured-project,.project-preview-image,.project-github-link{transition:none}
  .featured-project:hover,.project-github-link:hover,.featured-project:hover .project-preview-image,.project-preview-link:focus-visible .project-preview-image{transform:none}
+ .contact-email,.contact-social{transition:none}
+ .contact-email:hover,.contact-social:hover{transform:none}
  .interaction-ripple{display:none;animation:none}
  .interaction-ripple__wave,.interaction-ripple__ring,.interaction-ripple__particle{animation:none}
 }
